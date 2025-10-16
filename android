@@ -1,0 +1,15 @@
+# Remove locks
+rm -f .git/index.lock .git/HEAD.lock
+
+# Stage files (excluding the virus-triggering ones via .gitignore I just created)
+git add -A
+
+# Commit
+git commit -m "SideQuester complete source code"
+
+# Create a new repo at https://github.com/new (name it "sidequester")
+# Then add it:
+git remote add github https://github.com/YOUR_USERNAME/sidequester.git
+
+# Push
+git push -u github main
